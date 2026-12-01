@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bgP" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5C162E"/>
+      <stop offset="55%" stop-color="#2D132C"/>
+      <stop offset="100%" stop-color="#143D33"/>
+    </linearGradient>
+    <linearGradient id="goldP" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D19A36"/>
+      <stop offset="50%" stop-color="#FCE08B"/>
+      <stop offset="100%" stop-color="#E0B453"/>
+    </linearGradient>
+    <pattern id="songket" width="40" height="40" patternUnits="userSpaceOnUse">
+      <polygon points="20,4 36,20 20,36 4,20" fill="none" stroke="#E0B453" stroke-opacity="0.16" stroke-width="1"/>
+      <circle cx="20" cy="20" r="3" fill="#E0B453" fill-opacity="0.18"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgP)"/>
+  <rect width="800" height="600" fill="url(#songket)"/>
+  <rect x="26" y="26" width="748" height="548" rx="16" fill="none" stroke="url(#goldP)" stroke-width="2.5"/>
+  <rect x="38" y="38" width="724" height="524" rx="10" fill="none" stroke="url(#goldP)" stroke-width="1" stroke-opacity="0.55"/>
+  <!-- Rumah Limas Silhouette -->
+  <path d="M400,190 L575,305 L545,315 L605,365 L195,365 L255,315 L225,305 Z" fill="#1F0D18" stroke="url(#goldP)" stroke-width="3"/>
+  <rect x="235" y="365" width="330" height="75" fill="#143D33" stroke="url(#goldP)" stroke-width="2"/>
+  <path d="M275,365 L275,440 M335,365 L335,440 M400,365 L400,440 M465,365 L465,440 M525,365 L525,440" stroke="url(#goldP)" stroke-width="1.5"/>
+  <path d="M375,190 Q400,155 425,190" fill="none" stroke="url(#goldP)" stroke-width="3"/>
+  <text x="400" y="108" text-anchor="middle" fill="#FCE08B" font-family="Georgia, serif" font-size="18" letter-spacing="6">ADAT PALEMBANG</text>
+  <text x="400" y="145" text-anchor="middle" fill="#FDF8F0" font-family="Georgia, serif" font-size="34" font-weight="bold">Songket Sriwijaya</text>
+</svg>

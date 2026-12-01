@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bgD" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A3C34"/>
+      <stop offset="100%" stop-color="#2D5A4C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgD)"/>
+  <rect x="30" y="30" width="740" height="540" rx="20" fill="none" stroke="#C5A059" stroke-width="2" stroke-opacity="0.7"/>
+  <circle cx="400" cy="270" r="85" fill="#FAF7F2" fill-opacity="0.1" stroke="#C5A059" stroke-width="2"/>
+  <text x="400" y="285" text-anchor="middle" fill="#FAF7F2" font-family="Georgia, serif" font-size="52">❦</text>
+  <text x="400" y="405" text-anchor="middle" fill="#C5A059" font-family="Georgia, serif" font-size="22" letter-spacing="5">OUR WEDDING</text>
+</svg>

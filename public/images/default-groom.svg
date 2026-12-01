@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480">
+  <defs>
+    <linearGradient id="gbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A3C34"/>
+      <stop offset="100%" stop-color="#2D5A4C"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="480" fill="url(#gbg)"/>
+  <rect x="18" y="18" width="364" height="444" rx="180" fill="none" stroke="#C5A059" stroke-width="2" stroke-opacity="0.7"/>
+  <circle cx="200" cy="180" r="56" fill="#FAF7F2" fill-opacity="0.9"/>
+  <path d="M105,360 C105,290 148,255 200,255 C252,255 295,290 295,360 Z" fill="#FAF7F2" fill-opacity="0.9"/>
+  <path d="M170,255 L200,315 L230,255" fill="#1A3C34"/>
+  <polygon points="194,270 206,270 200,305" fill="#C5A059"/>
+  <text x="200" y="425" text-anchor="middle" fill="#FAF7F2" font-family="Georgia, serif" font-size="18" letter-spacing="3">MEMPELAI PRIA</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B0D0C"/>
+      <stop offset="55%" stop-color="#7A1C1C"/>
+      <stop offset="100%" stop-color="#1C1917"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C59B27"/>
+      <stop offset="50%" stop-color="#F5D77F"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="544" rx="18" fill="none" stroke="url(#gold)" stroke-width="2" stroke-opacity="0.65"/>
+  <rect x="40" y="40" width="720" height="520" rx="12" fill="none" stroke="#FAF7F2" stroke-width="1" stroke-opacity="0.25"/>
+  <!-- Rumah Gadang Bagonjong Silhouette -->
+  <path d="M180,350 Q235,295 250,210 Q275,280 330,305 Q375,260 400,175 Q425,260 470,305 Q525,280 550,210 Q565,295 620,350 L585,355 L585,430 L215,430 L215,355 Z" fill="#1C1917" stroke="url(#gold)" stroke-width="3"/>
+  <path d="M235,355 L565,355 M235,380 L565,380 M280,355 L280,430 M340,355 L340,430 M460,355 L460,430 M520,355 L520,430" stroke="url(#gold)" stroke-width="1.5" stroke-opacity="0.7"/>
+  <!-- Pucuak Rabuang Geometric Bottom -->
+  <path d="M90,520 L125,470 L160,520 L195,470 L230,520 L265,470 L300,520 L335,470 L370,520 L405,470 L440,520 L475,470 L510,520 L545,470 L580,520 L615,470 L650,520 L685,470 L710,520" fill="none" stroke="url(#gold)" stroke-width="2" stroke-opacity="0.5"/>
+  <text x="400" y="115" text-anchor="middle" fill="#D4AF37" font-family="Georgia, serif" font-size="18" letter-spacing="6">ADAT MINANGKABAU</text>
+  <text x="400" y="150" text-anchor="middle" fill="#FAF7F2" font-family="Georgia, serif" font-size="34" font-weight="bold">Ranah Minang Royal</text>
+</svg>

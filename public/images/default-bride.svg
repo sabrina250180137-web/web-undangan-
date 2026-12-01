@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480">
+  <defs>
+    <linearGradient id="bbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D5A4C"/>
+      <stop offset="100%" stop-color="#1A3C34"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="480" fill="url(#bbg)"/>
+  <rect x="18" y="18" width="364" height="444" rx="180" fill="none" stroke="#C5A059" stroke-width="2" stroke-opacity="0.7"/>
+  <path d="M150,120 Q200,85 250,120 L256,165 Q200,150 144,165 Z" fill="#C5A059"/>
+  <circle cx="200" cy="180" r="54" fill="#FAF7F2" fill-opacity="0.92"/>
+  <path d="M105,365 C115,290 155,255 200,255 C245,255 285,290 295,365 Z" fill="#FAF7F2" fill-opacity="0.92"/>
+  <circle cx="200" cy="272" r="10" fill="#C5A059"/>
+  <text x="200" y="425" text-anchor="middle" fill="#FAF7F2" font-family="Georgia, serif" font-size="18" letter-spacing="3">MEMPELAI WANITA</text>
+</svg>

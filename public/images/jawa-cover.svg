@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bgJ" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A3C34"/>
+      <stop offset="55%" stop-color="#28362B"/>
+      <stop offset="100%" stop-color="#4A2E1B"/>
+    </linearGradient>
+    <linearGradient id="goldJ" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C5A059"/>
+      <stop offset="50%" stop-color="#E7CE93"/>
+      <stop offset="100%" stop-color="#B08942"/>
+    </linearGradient>
+    <pattern id="kawung" width="48" height="48" patternUnits="userSpaceOnUse">
+      <circle cx="24" cy="24" r="10" fill="none" stroke="#C5A059" stroke-opacity="0.12" stroke-width="1"/>
+      <circle cx="0" cy="0" r="10" fill="none" stroke="#C5A059" stroke-opacity="0.12" stroke-width="1"/>
+      <circle cx="48" cy="0" r="10" fill="none" stroke="#C5A059" stroke-opacity="0.12" stroke-width="1"/>
+      <circle cx="0" cy="48" r="10" fill="none" stroke="#C5A059" stroke-opacity="0.12" stroke-width="1"/>
+      <circle cx="48" cy="48" r="10" fill="none" stroke="#C5A059" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgJ)"/>
+  <rect width="800" height="600" fill="url(#kawung)"/>
+  <rect x="28" y="28" width="744" height="544" rx="18" fill="none" stroke="url(#goldJ)" stroke-width="2" stroke-opacity="0.7"/>
+  <!-- Gunungan Wayang Silhouette -->
+  <path d="M400,175 C460,245 505,315 510,395 C475,410 440,425 400,445 C360,425 325,410 290,395 C295,315 340,245 400,175 Z" fill="#182621" fill-opacity="0.85" stroke="url(#goldJ)" stroke-width="3"/>
+  <path d="M400,205 L400,425 M355,345 Q400,310 445,345 M335,380 Q400,340 465,380" fill="none" stroke="url(#goldJ)" stroke-width="1.8" stroke-opacity="0.75"/>
+  <circle cx="400" cy="275" r="18" fill="none" stroke="url(#goldJ)" stroke-width="2"/>
+  <text x="400" y="108" text-anchor="middle" fill="#E7CE93" font-family="Georgia, serif" font-size="18" letter-spacing="6">ADAT JAWA KLASIK</text>
+  <text x="400" y="145" text-anchor="middle" fill="#FAF5EB" font-family="Georgia, serif" font-size="34" font-weight="bold">Keraton Mataram Heritage</text>
+</svg>
